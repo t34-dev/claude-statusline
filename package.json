@@ -3,10 +3,10 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "Claude Code statusline - real-time rate limits with countdown, context window usage, git branch, session timer, effort level, and CLI version. Pure bash, cross-platform.",
   "bin": {
-    "claude-statusline": "./bin/install.js"
+    "claude-statusline": "bin/install.js"
   },
   "keywords": [
     "claude",
